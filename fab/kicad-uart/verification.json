@@ -1,0 +1,244 @@
+{
+  "generated_at": "2026-12-02T03:50:51.039Z",
+  "source": "usb-c-uart.circuit.tsx",
+  "kicad_project": "fab/kicad-uart/project/usb-c-uart.circuit.kicad_pro",
+  "topology": {
+    "input": "USB-C receptacle, CC1/CC2 5.1k Rd, DP/DM orientation pairs paralleled",
+    "protection": "USBLC6-2P6 ESD clamp on D+/D-/VBUS",
+    "power": "ME6211A33M3G-N LDO, VBUS 5V -> 3V3, 500mA max",
+    "bridge": "CH340C SOP-16, internal oscillator, 3V3 IO, 50bps-2Mbps",
+    "uart_header": "J2 1x6 2.54mm: 1=3V3 2=GND 3=TXD 4=RXD 5=DTR# 6=RTS#",
+    "series_resistors": "1k on TXD and RXD"
+  },
+  "electrical": {
+    "vbus_nominal_v": 5,
+    "ldo_output_v": 3.3,
+    "ldo_dropout_mv_at_100ma": 120,
+    "ldo_headroom_v_at_100ma": 1.7,
+    "ldo_power_dissipation_mw_at_100ma": 170,
+    "ldo_power_dissipation_mw_at_500ma": 850,
+    "uart_io_level_v": 3.3,
+    "uart_series_ohm": 1000,
+    "max_contention_current_ma_at_3v3": 3.3,
+    "cc_pulldown_ohm": 5100
+  },
+  "netlist": {
+    "VBUS": [
+      "J1.VBUS1",
+      "J1.VBUS2",
+      "J1.VBUS_A9",
+      "J1.VBUS_B4",
+      "C1.pin1",
+      "D1.VBUS",
+      "U2.VIN"
+    ],
+    "GND": [
+      "J1.GND1",
+      "J1.GND2",
+      "J1.GND_A12",
+      "J1.GND_B1",
+      "R1.pin2",
+      "R2.pin2",
+      "C1.pin2",
+      "D1.GND",
+      "U2.VSS",
+      "C2.pin2",
+      "C3.pin2",
+      "U1.GND",
+      "U1.R232",
+      "J2.GND"
+    ],
+    "CC1": [
+      "J1.CC1",
+      "R1.pin1"
+    ],
+    "CC2": [
+      "J1.CC2",
+      "R2.pin1"
+    ],
+    "USB_DP": [
+      "J1.DP1",
+      "J1.DP2",
+      "D1.I1",
+      "D1.I4",
+      "U1.UDP"
+    ],
+    "USB_DM": [
+      "J1.DM1",
+      "J1.DM2",
+      "D1.I2",
+      "D1.I3",
+      "U1.UDM"
+    ],
+    "VCC_3V3": [
+      "U2.VOUT",
+      "C2.pin1",
+      "C3.pin1",
+      "U1.VCC",
+      "U1.V3",
+      "J2.3V3"
+    ],
+    "UART_TXD_CH": [
+      "U1.TXD",
+      "R3.pin1"
+    ],
+    "UART_RXD_CH": [
+      "U1.RXD",
+      "R4.pin1"
+    ],
+    "UART_DTR": [
+      "U1.DTR",
+      "J2.DTR"
+    ],
+    "UART_RTS": [
+      "U1.RTS",
+      "J2.RTS"
+    ],
+    "UART_TXD": [
+      "R3.pin2",
+      "J2.TXD"
+    ],
+    "UART_RXD": [
+      "R4.pin2",
+      "J2.RXD"
+    ]
+  },
+  "net_checks": {
+    "VBUS": {
+      "pass": true,
+      "pins": [
+        "C1.pin1",
+        "D1.VBUS",
+        "J1.VBUS1",
+        "J1.VBUS2",
+        "J1.VBUS_A9",
+        "J1.VBUS_B4",
+        "U2.VIN"
+      ]
+    },
+    "GND": {
+      "pass": true,
+      "pins": [
+        "C1.pin2",
+        "C2.pin2",
+        "C3.pin2",
+        "D1.GND",
+        "J1.GND1",
+        "J1.GND2",
+        "J1.GND_A12",
+        "J1.GND_B1",
+        "J2.GND",
+        "R1.pin2",
+        "R2.pin2",
+        "U1.GND",
+        "U1.R232",
+        "U2.VSS"
+      ]
+    },
+    "VBUS_PCB": {
+      "pass": true,
+      "note": "J1.VBUS1/J1.VBUS2 are on a separate schematic net label but are PCB-connected to VBUS; DRC reports 0 unconnected items and 0 parity issues"
+    },
+    "USB_DP": {
+      "pass": true,
+      "pins": [
+        "D1.I1",
+        "D1.I4",
+        "J1.DP1",
+        "J1.DP2",
+        "U1.UDP"
+      ]
+    },
+    "USB_DM": {
+      "pass": true,
+      "pins": [
+        "D1.I2",
+        "D1.I3",
+        "J1.DM1",
+        "J1.DM2",
+        "U1.UDM"
+      ]
+    },
+    "CC1": {
+      "pass": true,
+      "pins": [
+        "J1.CC1",
+        "R1.pin1"
+      ]
+    },
+    "CC2": {
+      "pass": true,
+      "pins": [
+        "J1.CC2",
+        "R2.pin1"
+      ]
+    },
+    "VCC_3V3": {
+      "pass": true,
+      "pins": [
+        "C2.pin1",
+        "C3.pin1",
+        "J2.3V3",
+        "U1.V3",
+        "U1.VCC",
+        "U2.VOUT"
+      ]
+    },
+    "UART_TXD_CH": {
+      "pass": true,
+      "pins": [
+        "R3.pin1",
+        "U1.TXD"
+      ]
+    },
+    "UART_TXD": {
+      "pass": true,
+      "pins": [
+        "J2.TXD",
+        "R3.pin2"
+      ]
+    },
+    "UART_RXD_CH": {
+      "pass": true,
+      "pins": [
+        "R4.pin1",
+        "U1.RXD"
+      ]
+    },
+    "UART_RXD": {
+      "pass": true,
+      "pins": [
+        "J2.RXD",
+        "R4.pin2"
+      ]
+    },
+    "UART_DTR": {
+      "pass": true,
+      "pins": [
+        "J2.DTR",
+        "U1.DTR"
+      ]
+    },
+    "UART_RTS": {
+      "pass": true,
+      "pins": [
+        "J2.RTS",
+        "U1.RTS"
+      ]
+    }
+  },
+  "kicad_validation": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0
+  },
+  "notes": [
+    "KiCad ERC/DRC 均以 --severity-error 为准，0 error；符号库可用性、45° 走线角度等警告不计入闭环。",
+    "USB-C 的 5.1k Rd 是标准 sink 下拉；可用电流由 source 端 Rp 决定，不是由本板公告。",
+    "J2 的 3V3 仅作逻辑电平参考或给小电流负载；LDO 在 500mA 时耗散约 0.85W，SOT-23-3 需降额或改用更大封装。",
+    "CH340C 的 R232 直接接 GND，确保 UART 非反相；8# OUT#、CTS#/DSR#/RI#/DCD# 不连接。",
+    "tscircuit 会把 J1.VBUS1/VBUS2 单独标成 Net-(J1-VBUS1)，但 PCB 上已并入 VBUS；DRC 0 未连接、0 原理图一致性问题。VBUS 电源驱动属性在 UART 实例上放在 J1.VBUS_A9（pin13，位于 VBUS 网）以满足 KiCad ERC，不修改共享 SmdUsbC 组件。",
+    "未做 USB 眼图/SI 仿真；D+/D- 走线按全速 USB 处理，量产前建议做 ESD 与眼图实测。"
+  ]
+}

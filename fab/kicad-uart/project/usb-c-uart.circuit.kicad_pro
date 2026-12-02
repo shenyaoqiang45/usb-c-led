@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "head": {
+    "generator": "circuit-json-to-kicad",
+    "generator_version": "0.0.1",
+    "project_name": "usb-c-uart.circuit",
+    "created": "2026-12-02T03:50:13.010Z",
+    "modified": "2026-12-02T03:50:13.010Z"
+  },
+  "meta": {
+    "version": 1
+  },
+  "text_variables": {},
+  "libraries": {
+    "pinned_symbol_libs": [],
+    "pinned_footprint_libs": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "meta": {
+      "version": 0
+    }
+  },
+  "erc": {
+    "meta": {
+      "version": 0
+    },
+    "erc_exclusions": []
+  },
+  "net_settings": {
+    "meta": {
+      "version": 3
+    },
+    "last_net_id": 0,
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.1,
+        "via_diameter": 0.3,
+        "via_drill": 0.2,
+        "clearance": 0.2
+      }
+    ],
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "page_layout_descr_file": "",
+    "last_paths": {}
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "last_opened_files": [
+      "usb-c-uart.circuit.kicad_sch"
+    ]
+  },
+  "board": {
+    "meta": {
+      "version": 1
+    },
+    "design_settings": {
+      "rules": {
+        "min_via_annular_width": 0.04999999999999999,
+        "min_hole_clearance": 0.2,
+        "min_via_diameter": 0.3,
+        "min_track_width": 0.1,
+        "min_through_hole_diameter": 0.2,
+        "min_copper_edge_clearance": 0.2
+      }
+    },
+    "last_opened_board": "usb-c-uart.circuit.kicad_pcb"
+  },
+  "sheets": [
+    [
+      "6216a4b2-4ae4-4219-bc95-b62719e21a91",
+      "Root"
+    ],
+    [
+      "c2d45571-a855-4f82-a36e-bc257a820bb6",
+      "USB-C to 3V3 TTL UART"
+    ]
+  ]
+}
