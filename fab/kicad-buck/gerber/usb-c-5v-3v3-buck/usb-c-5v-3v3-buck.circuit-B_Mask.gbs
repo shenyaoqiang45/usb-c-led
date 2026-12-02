@@ -1,0 +1,30 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-12-02T15:04:55+08:00*%
+%TF.ProjectId,usb-c-5v-3v3-buck.circuit,7573622d-632d-4357-962d-3376332d6275,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Soldermask,Bot*%
+%TF.FilePolarity,Negative*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-02 15:04:55*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%ADD10O,1.799996X1.199998*%
+%ADD11O,1.999996X1.199998*%
+%ADD12C,0.750011*%
+G04 APERTURE END LIST*
+D10*
+%TO.C,J1*%
+X83225914Y-104325112D03*
+D11*
+X87405738Y-104325112D03*
+X87405738Y-95674888D03*
+D10*
+X83225914Y-95674888D03*
+D12*
+X87180611Y-97100082D03*
+X87180611Y-102899918D03*
+%TD*%
+M02*

@@ -4,8 +4,8 @@
     "generator": "circuit-json-to-kicad",
     "generator_version": "0.0.1",
     "project_name": "usb-c-5v-3v3-buck.circuit",
-    "created": "2026-12-02T03:15:56.924Z",
-    "modified": "2026-12-02T03:15:56.924Z"
+    "created": "2026-12-02T07:03:01.534Z",
+    "modified": "2026-12-02T07:03:01.534Z"
   },
   "meta": {
     "version": 1
@@ -36,8 +36,8 @@
       {
         "name": "Default",
         "track_width": 0.1,
-        "via_diameter": 0.3,
-        "via_drill": 0.2,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
         "clearance": 0.2
       }
     ],
@@ -62,11 +62,11 @@
     },
     "design_settings": {
       "rules": {
-        "min_via_annular_width": 0.04999999999999999,
+        "min_via_annular_width": 0.05000000000000002,
         "min_hole_clearance": 0.2,
-        "min_via_diameter": 0.3,
+        "min_via_diameter": 0.4,
         "min_track_width": 0.1,
-        "min_through_hole_diameter": 0.2,
+        "min_through_hole_diameter": 0.3,
         "min_copper_edge_clearance": 0.2
       }
     },
@@ -74,11 +74,11 @@
   },
   "sheets": [
     [
-      "5f992d5b-ceee-4782-81f7-9975c3fa97ae",
+      "1ef624c4-d0cc-4f50-8f02-e0d7009086e6",
       "Root"
     ],
     [
-      "11b2df40-6514-4da0-abfb-0c0b805db896",
+      "f37debde-5947-48eb-ac2e-7491b9572ca5",
       "USB-C 5V to 3.3V Buck"
     ]
   ]

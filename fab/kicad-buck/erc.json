@@ -1,7 +1,7 @@
 {
     "$schema": "https://schemas.kicad.org/erc.v1.json",
     "coordinate_units": "mm",
-    "date": "2026-12-02T11:16:08",
+    "date": "2026-12-02T15:03:35",
     "ignored_checks": [
         {
             "description": "Global label only appears once in the schematic",
@@ -27,12 +27,12 @@
     "sheets": [
         {
             "path": "/",
-            "uuid_path": "/c4a0c2c8-1bd4-4fbf-8685-d654d496dc4f",
+            "uuid_path": "/616b71a3-e58d-458d-90de-8995e2f288d4",
             "violations": []
         },
         {
             "path": "/USB-C 5V to 3.3V Buck/",
-            "uuid_path": "/c4a0c2c8-1bd4-4fbf-8685-d654d496dc4f/2d7bd0e0-4af1-44ac-8483-a8fbff4984e2",
+            "uuid_path": "/616b71a3-e58d-458d-90de-8995e2f288d4/2ec9e79c-87dc-4b4d-a2c4-b21462116c0e",
             "violations": []
         }
     ],

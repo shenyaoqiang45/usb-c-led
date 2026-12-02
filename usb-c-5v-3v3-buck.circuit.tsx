@@ -19,7 +19,11 @@ export default () => (
     minTraceToHoleEdgeClearance="0.2mm"
     minTraceToPadEdgeClearance="0.2mm"
     minViaEdgeToPadEdgeClearance="0.2mm"
-    minViaHoleEdgeToViaHoleEdgeClearance="0.2mm"
+    minViaHoleEdgeToViaHoleEdgeClearance="0.3mm"
+    pcbStyle={{
+      viaHoleDiameter: "0.3mm",
+      viaPadDiameter: "0.4mm",
+    }}
   >
     <schematicsheet name="Main" displayName="USB-C 5V to 3.3V Buck">
       {/* USB-C receptacle: VBUS/GND on both orientation pairs, CC pull-downs. */}

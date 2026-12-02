@@ -2,7 +2,7 @@
   (version 20250114)
   (generator circuit-json-to-kicad)
   (generator_version 0.0.1)
-  (uuid c4a0c2c8-1bd4-4fbf-8685-d654d496dc4f)
+  (uuid 616b71a3-e58d-458d-90de-8995e2f288d4)
   (paper
     A4
   )
@@ -28,7 +28,7 @@
     (fill
       (color 0 0 0 0)
     )
-    (uuid 2d7bd0e0-4af1-44ac-8483-a8fbff4984e2)
+    (uuid 2ec9e79c-87dc-4b4d-a2c4-b21462116c0e)
     (property "Sheetname" "USB-C 5V to 3.3V Buck"
       (id 0)
       (at 25.4 24.7 0)
@@ -51,7 +51,7 @@
     )
     (instances
       (project ""
-        (path "/c4a0c2c8-1bd4-4fbf-8685-d654d496dc4f"
+        (path "/616b71a3-e58d-458d-90de-8995e2f288d4"
           (page "2")
         )
       )
