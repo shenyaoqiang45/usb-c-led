@@ -1,0 +1,149 @@
+{
+  "generated_at": "2026-12-02T03:17:41.379Z",
+  "source": "usb-c-5v-3v3-buck.circuit.tsx",
+  "kicad_project": "fab/kicad-buck/project/usb-c-5v-3v3-buck.circuit.kicad_pro",
+  "topology": {
+    "input": "USB-C 5V (CC1/CC2 5.1k Rd)",
+    "controller": "SY8089A1AAC SOT-23-5, 1.5MHz, 2A",
+    "inductor": "CYA0420-2.2UH, 3A rated / 5A sat",
+    "output": "3.3V nominal"
+  },
+  "electrical": {
+    "feedback_top_ohm": 100000,
+    "feedback_bottom_ohm": 22100,
+    "vfb_v": 0.6,
+    "calculated_vout_v": 3.3149,
+    "error_vs_3v3_pct": 0.45,
+    "duty_cycle": 0.663,
+    "inductor_ripple_a_pp": 0.339,
+    "inductor_peak_a_at_2A": 2.169,
+    "inductor_sat_margin_pct": 56.6,
+    "output_ripple_approx_mv": 1.28
+  },
+  "netlist": {
+    "VBUS": [
+      "J1.VBUS1",
+      "J1.VBUS2",
+      "J1.VBUS_A9",
+      "J1.VBUS_B4",
+      "C1.pin1",
+      "U1.EN",
+      "U1.IN"
+    ],
+    "GND": [
+      "J1.GND1",
+      "J1.GND2",
+      "J1.GND_A12",
+      "J1.GND_B1",
+      "R1.pin2",
+      "R2.pin2",
+      "C1.pin2",
+      "U1.GND",
+      "C3.pin2",
+      "C4.pin2",
+      "R5.pin2"
+    ],
+    "CC1": [
+      "J1.CC1",
+      "R1.pin1"
+    ],
+    "CC2": [
+      "J1.CC2",
+      "R2.pin1"
+    ],
+    "SW": [
+      "U1.LX",
+      "L1.pin1"
+    ],
+    "FB": [
+      "U1.FB",
+      "R4.pin2",
+      "R5.pin1"
+    ],
+    "VOUT_3V3": [
+      "L1.pin2",
+      "C3.pin1",
+      "C4.pin1",
+      "R4.pin1"
+    ]
+  },
+  "net_checks": {
+    "VBUS": {
+      "pass": true,
+      "pins": [
+        "C1.pin1",
+        "J1.VBUS1",
+        "J1.VBUS2",
+        "J1.VBUS_A9",
+        "J1.VBUS_B4",
+        "U1.EN",
+        "U1.IN"
+      ]
+    },
+    "GND": {
+      "pass": true,
+      "pins": [
+        "C1.pin2",
+        "C3.pin2",
+        "C4.pin2",
+        "J1.GND1",
+        "J1.GND2",
+        "J1.GND_A12",
+        "J1.GND_B1",
+        "R1.pin2",
+        "R2.pin2",
+        "R5.pin2",
+        "U1.GND"
+      ]
+    },
+    "SW": {
+      "pass": true,
+      "pins": [
+        "L1.pin1",
+        "U1.LX"
+      ]
+    },
+    "FB": {
+      "pass": true,
+      "pins": [
+        "R4.pin2",
+        "R5.pin1",
+        "U1.FB"
+      ]
+    },
+    "VOUT_3V3": {
+      "pass": true,
+      "pins": [
+        "C3.pin1",
+        "C4.pin1",
+        "L1.pin2",
+        "R4.pin1"
+      ]
+    },
+    "CC1": {
+      "pass": true,
+      "pins": [
+        "J1.CC1",
+        "R1.pin1"
+      ]
+    },
+    "CC2": {
+      "pass": true,
+      "pins": [
+        "J1.CC2",
+        "R2.pin1"
+      ]
+    }
+  },
+  "kicad_validation": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0
+  },
+  "notes": [
+    "KiCad ERC/DRC 是以 --severity-error 为准，0 错误；警告（符号库缺失等）不影响本轮闭环。",
+    "未做 SPICE 瞬态仿真：SY8089A1AAC 无可用 SPICE 模型，输出值由数据手册 Vfb 与分压比解析计算。",
+    "输入采用 10uF 0805（数据手册最低要求）；未额外放 100nF，因为 tscircuit 会把该网络标签放在导线中点导致 KiCad ERC 误报悬空。"
+  ]
+}

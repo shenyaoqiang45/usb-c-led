@@ -1,0 +1,40 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-02T11:16:08",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/c4a0c2c8-1bd4-4fbf-8685-d654d496dc4f",
+            "violations": []
+        },
+        {
+            "path": "/USB-C 5V to 3.3V Buck/",
+            "uuid_path": "/c4a0c2c8-1bd4-4fbf-8685-d654d496dc4f/2d7bd0e0-4af1-44ac-8483-a8fbff4984e2",
+            "violations": []
+        }
+    ],
+    "source": "usb-c-5v-3v3-buck.circuit.kicad_sch"
+}
