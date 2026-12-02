@@ -1,0 +1,60 @@
+(kicad_sch
+  (version 20250114)
+  (generator circuit-json-to-kicad)
+  (generator_version 0.0.1)
+  (uuid 888263e0-9dec-4707-8dfe-5a8857bb9ce7)
+  (paper
+    A4
+  )
+  (lib_symbols)
+  (sheet_instances
+    (path "/"
+      (page "1")
+    )
+  )
+  (embedded_fonts no)
+  (sheet
+    (at 25.4 25.4)
+    (size 40 25)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.1524)
+      (type solid)
+    )
+    (fill
+      (color 0 0 0 0)
+    )
+    (uuid 0257cf8d-eab9-458c-9a6d-bc6489241673)
+    (property "Sheetname" "MCP9808 I2C Temperature Sensor"
+      (id 0)
+      (at 25.4 24.7 0)
+      (effects
+        (font
+          (size 1.524 1.524)
+        )
+        (justify left bottom)
+      )
+    )
+    (property "Sheetfile" "main.kicad_sch"
+      (id 1)
+      (at 25.4 51.1 0)
+      (effects
+        (font
+          (size 1.524 1.524)
+        )
+        (justify left top)
+      )
+    )
+    (instances
+      (project ""
+        (path "/888263e0-9dec-4707-8dfe-5a8857bb9ce7"
+          (page "2")
+        )
+      )
+    )
+  )
+)

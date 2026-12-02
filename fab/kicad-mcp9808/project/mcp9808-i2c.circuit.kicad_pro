@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "head": {
+    "generator": "circuit-json-to-kicad",
+    "generator_version": "0.0.1",
+    "project_name": "mcp9808-i2c.circuit",
+    "created": "2026-12-02T07:13:24.369Z",
+    "modified": "2026-12-02T07:13:24.369Z"
+  },
+  "meta": {
+    "version": 1
+  },
+  "text_variables": {},
+  "libraries": {
+    "pinned_symbol_libs": [],
+    "pinned_footprint_libs": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "meta": {
+      "version": 0
+    }
+  },
+  "erc": {
+    "meta": {
+      "version": 0
+    },
+    "erc_exclusions": []
+  },
+  "net_settings": {
+    "meta": {
+      "version": 3
+    },
+    "last_net_id": 0,
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.1,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "clearance": 0.2
+      }
+    ],
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "page_layout_descr_file": "",
+    "last_paths": {}
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "last_opened_files": [
+      "mcp9808-i2c.circuit.kicad_sch"
+    ]
+  },
+  "board": {
+    "meta": {
+      "version": 1
+    },
+    "design_settings": {
+      "rules": {
+        "min_via_annular_width": 0.05000000000000002,
+        "min_hole_clearance": 0.2,
+        "min_via_diameter": 0.4,
+        "min_track_width": 0.1,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.2
+      }
+    },
+    "last_opened_board": "mcp9808-i2c.circuit.kicad_pcb"
+  },
+  "sheets": [
+    [
+      "ed305aef-51c4-4e6e-ba3c-456b87010a39",
+      "Root"
+    ],
+    [
+      "23a3879c-d63b-41e8-95ae-1eb0cdc62574",
+      "MCP9808 I2C Temperature Sensor"
+    ]
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-12-02T07:15:07.000Z",
+  "source": "mcp9808-i2c.circuit.tsx",
+  "kicad_project": "fab/kicad-mcp9808/project/mcp9808-i2c.circuit.kicad_pro",
+  "topology": {
+    "sensor": "MCP9808T-E/MS (JLCPCB C129490), MSOP-8, I2C/SMBus, 2.7-5.5V",
+    "i2c_address": "0x18 (A2=A1=A0 tied to GND)",
+    "pullups": "4.7k on SDA, SCL and open-drain ALERT",
+    "decoupling": "100nF from VDD to GND",
+    "header": "J1 1x5 2.54mm: 1=VCC 2=GND 3=SDA 4=SCL 5=ALERT",
+    "power": "Host-supplied VCC, 3.3V or 5V; no onboard regulator"
+  },
+  "electrical": {
+    "supply_min_v": 2.7,
+    "supply_max_v": 5.5,
+    "pullup_ohm": 4700,
+    "pullup_current_ma_at_3v3": 0.617,
+    "pullup_current_ma_at_5v": 0.979,
+    "i2c_standard_mode_rise_limit_us": 1.0,
+    "max_bus_capacitance_pf_at_4k7": 250,
+    "via_drill_mm": 0.3,
+    "via_outer_diameter_mm": 0.4,
+    "via_count": 13
+  },
+  "netlist": {
+    "VCC": [
+      "J1.VCC",
+      "R1.pin1",
+      "R2.pin1",
+      "R3.pin1",
+      "C1.pin1",
+      "U1.VDD"
+    ],
+    "GND": [
+      "J1.GND",
+      "U1.GND",
+      "U1.A2",
+      "U1.A1",
+      "U1.A0",
+      "C1.pin2"
+    ],
+    "SDA": [
+      "J1.SDA",
+      "R1.pin2",
+      "U1.SDA"
+    ],
+    "SCL": [
+      "J1.SCL",
+      "R2.pin2",
+      "U1.SCL"
+    ],
+    "ALERT": [
+      "J1.ALERT",
+      "R3.pin2",
+      "U1.ALERT"
+    ]
+  },
+  "net_checks": {
+    "VCC": {
+      "pass": true,
+      "pins": [
+        "C1.pin1",
+        "J1.VCC",
+        "R1.pin1",
+        "R2.pin1",
+        "R3.pin1",
+        "U1.VDD"
+      ]
+    },
+    "GND": {
+      "pass": true,
+      "pins": [
+        "C1.pin2",
+        "J1.GND",
+        "U1.A0",
+        "U1.A1",
+        "U1.A2",
+        "U1.GND"
+      ]
+    },
+    "SDA": {
+      "pass": true,
+      "pins": [
+        "J1.SDA",
+        "R1.pin2",
+        "U1.SDA"
+      ]
+    },
+    "SCL": {
+      "pass": true,
+      "pins": [
+        "J1.SCL",
+        "R2.pin2",
+        "U1.SCL"
+      ]
+    },
+    "ALERT": {
+      "pass": true,
+      "pins": [
+        "J1.ALERT",
+        "R3.pin2",
+        "U1.ALERT"
+      ]
+    },
+    "ADDRESS_PINS": {
+      "pass": true,
+      "note": "A2/A1/A0 all on GND -> 7-bit address 0x18"
+    },
+    "POWER_DRIVE": {
+      "pass": true,
+      "note": "J1 pin1 declares providesPower and pin2 providesGround, satisfying KiCad ERC for the host-supplied bus"
+    }
+  },
+  "kicad_validation": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0
+  },
+  "notes": [
+    "KiCad ERC/DRC 均以 --severity-error 为准，0 error；警告不计入闭环。",
+    "A2/A1/A0 硬接 GND，I2C 7 位地址固定 0x18；如需多片并联必须改地址焊盘连接。",
+    "SDA/SCL/ALERT 均为开漏，4.7k 上拉适配短距离板级/模块级总线；I2C 标准模式 tr<=1us 时 4.7k 对应最大总线电容约 250pF，更长/更大电容总线建议降到 2.2k-3.3k。",
+    "ALERT 是开漏中断输出，必须由主机侧或本板 4.7k 上拉；不使用中断时可悬空 J1 pin5。",
+    "VCC 由主机提供，未板载 LDO；务必确认主机 I2C 电平与 MCP9808 的 2.7-5.5V 供电范围一致。",
+    "通过 board.pcbStyle 把过孔设为 0.3mm 钻孔/0.4mm 外径，符合嘉立创最小孔径 0.3mm 免费档；ERC/DRC 0 error。",
+    "制造文件在 fab/kicad-mcp9808/gerber/，合并钻孔文件刀具为 T1C0.300（过孔）与 T2C1.000（排针）。"
+  ]
+}
