@@ -44,6 +44,7 @@ export const Ch340c = (props: ChipProps<typeof pinLabels>) => (
     pinLabels={pinLabels}
     pinAttributes={pinAttributes}
     manufacturerPartNumber="CH340C"
+    supplierPartNumbers={{ jlcpcb: ["C84681"] }}
     footprint="soic16"
     {...props}
   />

@@ -1,0 +1,1868 @@
+(export
+	(version "E")
+	(design
+		(source "E:\\2027\\AI-PCB\\usb-c-led\\fab\\kicad-uart\\project\\usb-c-uart.circuit.kicad_sch")
+		(date "2026-12-02T11:42:42")
+		(tool "Eeschema 10.0.8")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "usb-c-uart.circuit.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+		(sheet
+			(number "2")
+			(name "/USB-C to 3V3 TTL UART/")
+			(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "main.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "C1")
+			(value "10uF")
+			(description "Capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "capacitor_down")
+				(description "Capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "6afb23ca-6e9b-40f9-97ba-380ff6a2e8a1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C2")
+			(value "10uF")
+			(description "Capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "capacitor_down")
+				(description "Capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "b1ac79b6-bb20-40ec-94a8-7db1bafb86a5")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "C3")
+			(value "100nF")
+			(description "Capacitor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Capacitor")
+			)
+			(libsource
+				(lib "Device")
+				(part "capacitor_down_2")
+				(description "Capacitor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "C cap capacitor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "C_*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "fa39c041-bb70-46a2-b88b-1ef3f334c27c")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "D1")
+			(value "USBLC6-2P6(UMW)")
+			(description "Integrated Circuit")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Integrated Circuit")
+			)
+			(libsource
+				(lib "Device")
+				(part "U_USBLC6-2P6_UMW")
+				(description "Integrated Circuit")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "U IC chip")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "a020aca8-8f61-437b-bc3d-c2b4b20ef30d")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J1")
+			(value "TYPE-C-31-M-12")
+			(description "Integrated Circuit")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Integrated Circuit")
+			)
+			(libsource
+				(lib "Device")
+				(part "U_TYPE-C-31-M-12")
+				(description "Integrated Circuit")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "U IC chip")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "a3b61b4d-8c63-4c26-8c46-be4fa7f3ed68")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "J2")
+			(description "Component")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Component")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x6_J2")
+				(description "Component")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "9c866fa5-4d97-41e5-a991-371283fe7444")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R1")
+			(value "5.1kΩ")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "boxresistor_down")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "6fa44e48-2dbd-4ce2-bb10-903eef308048")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R2")
+			(value "5.1kΩ")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "boxresistor_down")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "472ec1c3-0615-4610-8cd7-108f961bb3a3")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R3")
+			(value "1kΩ")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "boxresistor_right")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "a7abc3bb-08fc-488b-8dca-2c7fb9f03de7")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "R4")
+			(value "1kΩ")
+			(description "Resistor")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(libsource
+				(lib "Device")
+				(part "boxresistor_right_2")
+				(description "Resistor")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "R res resistor")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "R_*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "7fb4c124-0a3b-472b-bdc2-7cbd3ea2e1a6")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U1")
+			(value "CH340C")
+			(description "Integrated Circuit")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Integrated Circuit")
+			)
+			(libsource
+				(lib "Device")
+				(part "U_CH340C")
+				(description "Integrated Circuit")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "U IC chip")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "46479fd3-eac4-4a5d-ac3d-be43ea921651")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "9")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "U2")
+			(value "ME6211A33M3G-N")
+			(description "Integrated Circuit")
+			(fields
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Integrated Circuit")
+			)
+			(libsource
+				(lib "Device")
+				(part "U_ME6211A33M3G-N")
+				(description "Integrated Circuit")
+			)
+			(property
+				(name "Sheetname")
+				(value "USB-C to 3V3 TTL UART")
+			)
+			(property
+				(name "Sheetfile")
+				(value "main.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "U IC chip")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "*")
+			)
+			(sheetpath
+				(names "/USB-C to 3V3 TTL UART/")
+				(tstamps "/25fa4a21-49fc-41d4-989c-9b073d16bdf7/")
+			)
+			(tstamps "aa1e6724-3ff7-4e0d-902d-b812d5776412")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x6_J2")
+			(description "Component")
+			(footprints
+				(fp "*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "J")
+				(field
+					(name "Footprint") "tscircuit:pin_header_pinrow6_rows1_p2_54mm_id1mm_od1_5mm_male")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Component")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "3V3")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "TXD")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "RXD")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "DTR")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "RTS")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "U_CH340C")
+			(description "Integrated Circuit")
+			(footprints
+				(fp "*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "U")
+				(field
+					(name "Footprint") "tscircuit:CH340C")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Integrated Circuit")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "TXD")
+					(type "output")
+				)
+				(pin
+					(num "3")
+					(name "RXD")
+					(type "input")
+				)
+				(pin
+					(num "4")
+					(name "V3")
+					(type "power_in")
+				)
+				(pin
+					(num "5")
+					(name "UDP")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "UDM")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "NC")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "OUT")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "CTS")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "DSR")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "RI")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "DCD")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "DTR")
+					(type "output")
+				)
+				(pin
+					(num "14")
+					(name "RTS")
+					(type "output")
+				)
+				(pin
+					(num "15")
+					(name "R232")
+					(type "input")
+				)
+				(pin
+					(num "16")
+					(name "VCC")
+					(type "power_in")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "U_ME6211A33M3G-N")
+			(description "Integrated Circuit")
+			(footprints
+				(fp "*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "U")
+				(field
+					(name "Footprint") "tscircuit:ME6211A33M3G-N")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Integrated Circuit")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "VSS")
+					(type "power_in")
+				)
+				(pin
+					(num "2")
+					(name "VOUT")
+					(type "power_out")
+				)
+				(pin
+					(num "3")
+					(name "VIN")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "U_TYPE-C-31-M-12")
+			(description "Integrated Circuit")
+			(footprints
+				(fp "*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "U")
+				(field
+					(name "Footprint") "tscircuit:TYPE-C-31-M-12")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Integrated Circuit")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "GND1")
+					(type "power_out")
+				)
+				(pin
+					(num "2")
+					(name "GND2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "VBUS1")
+					(type "power_out")
+				)
+				(pin
+					(num "4")
+					(name "VBUS2")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "SBU2")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "CC1")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "DM2")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "DP1")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "DM1")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "DP2")
+					(type "passive")
+				)
+				(pin
+					(num "11")
+					(name "SBU1")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "CC2")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "VBUS_A9")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "VBUS_B4")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "GND_A12")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "GND_B1")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "U_USBLC6-2P6_UMW")
+			(description "Integrated Circuit")
+			(footprints
+				(fp "*")
+			)
+			(fields
+				(field
+					(name "Reference") "U")
+				(field
+					(name "Value") "U")
+				(field
+					(name "Footprint") "tscircuit:USBLC6-2P6_UMW")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Integrated Circuit")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "I1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "3")
+					(name "I2")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "I3")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "VBUS")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "I4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "boxresistor_down")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint") "tscircuit:0402WGF5101TCE")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "boxresistor_right")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint") "tscircuit:MCS04020D1001BE000")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "boxresistor_right_2")
+			(description "Resistor")
+			(footprints
+				(fp "R_*")
+			)
+			(fields
+				(field
+					(name "Reference") "R")
+				(field
+					(name "Value") "R")
+				(field
+					(name "Footprint") "tscircuit:MCS04020D1001BE000")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Resistor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "capacitor_down")
+			(description "Capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint") "tscircuit:CL21A106KAYNNNE")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Device")
+			(part "capacitor_down_2")
+			(description "Capacitor")
+			(footprints
+				(fp "C_*")
+			)
+			(fields
+				(field
+					(name "Reference") "C")
+				(field
+					(name "Value") "C")
+				(field
+					(name "Footprint") "tscircuit:CL05B104KO5NNNC")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Capacitor")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "2")
+					(type "passive")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "Device")
+			(uri "${KICAD10_SYMBOL_DIR}/Device.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "/USB-C to 3V3 TTL UART/CC1")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "CC1_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "/USB-C to 3V3 TTL UART/CC2")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "12")
+				(pinfunction "CC2_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "/USB-C to 3V3 TTL UART/UART_DTR")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "DTR_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "13")
+				(pinfunction "DTR_13")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "4")
+			(name "/USB-C to 3V3 TTL UART/UART_RTS")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "RTS_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "14")
+				(pinfunction "RTS_14")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "5")
+			(name "/USB-C to 3V3 TTL UART/UART_RXD")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "RXD_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "R4")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "/USB-C to 3V3 TTL UART/UART_RXD_CH")
+			(class "Default")
+			(node
+				(ref "R4")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "3")
+				(pinfunction "RXD_3")
+				(pintype "input")
+			)
+		)
+		(net
+			(code "7")
+			(name "/USB-C to 3V3 TTL UART/UART_TXD")
+			(class "Default")
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "TXD_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "R3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "/USB-C to 3V3 TTL UART/UART_TXD_CH")
+			(class "Default")
+			(node
+				(ref "R3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "2")
+				(pinfunction "TXD_2")
+				(pintype "output")
+			)
+		)
+		(net
+			(code "9")
+			(name "/USB-C to 3V3 TTL UART/USB_DM")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "3")
+				(pinfunction "I2_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "4")
+				(pinfunction "I3_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "DM2_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "DM1_9")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "6")
+				(pinfunction "UDM_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "/USB-C to 3V3 TTL UART/USB_DP")
+			(class "Default")
+			(node
+				(ref "D1")
+				(pin "1")
+				(pinfunction "I1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "6")
+				(pinfunction "I4_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "10")
+				(pinfunction "DP2_10")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "DP1_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "5")
+				(pinfunction "UDP_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "GND1_1")
+				(pintype "power_out")
+			)
+			(node
+				(ref "J1")
+				(pin "15")
+				(pinfunction "GND_A12_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "16")
+				(pinfunction "GND_B1_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "GND2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "GND_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R1")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "R2")
+				(pin "2")
+				(pinfunction "2_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "1")
+				(pinfunction "GND_1")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "15")
+				(pinfunction "R232_15")
+				(pintype "input")
+			)
+			(node
+				(ref "U2")
+				(pin "1")
+				(pinfunction "VSS_1")
+				(pintype "power_in")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(J1-VBUS1)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "VBUS1_3")
+				(pintype "power_out")
+			)
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "VBUS2_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "VBUS")
+			(class "Default")
+			(node
+				(ref "C1")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "D1")
+				(pin "5")
+				(pinfunction "VBUS_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "13")
+				(pinfunction "VBUS_A9_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J1")
+				(pin "14")
+				(pinfunction "VBUS_B4_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "U2")
+				(pin "3")
+				(pinfunction "VIN_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "VCC_3V3")
+			(class "Default")
+			(node
+				(ref "C2")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "C3")
+				(pin "1")
+				(pinfunction "1_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "3V3_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "U1")
+				(pin "16")
+				(pinfunction "VCC_16")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U1")
+				(pin "4")
+				(pinfunction "V3_4")
+				(pintype "power_in")
+			)
+			(node
+				(ref "U2")
+				(pin "2")
+				(pinfunction "VOUT_2")
+				(pintype "power_out")
+			)
+		)
+		(net
+			(code "15")
+			(name "unconnected-(J1-SBU1-Pad11)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "11")
+				(pinfunction "SBU1_11")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "16")
+			(name "unconnected-(J1-SBU2-Pad5)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "SBU2_5")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "17")
+			(name "unconnected-(U1-CTS-Pad9)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "9")
+				(pinfunction "CTS_9")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "18")
+			(name "unconnected-(U1-DCD-Pad12)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "12")
+				(pinfunction "DCD_12")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "19")
+			(name "unconnected-(U1-DSR-Pad10)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "10")
+				(pinfunction "DSR_10")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "20")
+			(name "unconnected-(U1-NC-Pad7)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "7")
+				(pinfunction "NC_7")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "21")
+			(name "unconnected-(U1-OUT-Pad8)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "8")
+				(pinfunction "OUT_8")
+				(pintype "passive+no_connect")
+			)
+		)
+		(net
+			(code "22")
+			(name "unconnected-(U1-RI-Pad11)")
+			(class "Default")
+			(node
+				(ref "U1")
+				(pin "11")
+				(pinfunction "RI_11")
+				(pintype "passive+no_connect")
+			)
+		)
+	)
+)

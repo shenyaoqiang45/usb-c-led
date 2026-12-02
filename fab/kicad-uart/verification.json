@@ -20,7 +20,10 @@
     "uart_io_level_v": 3.3,
     "uart_series_ohm": 1000,
     "max_contention_current_ma_at_3v3": 3.3,
-    "cc_pulldown_ohm": 5100
+    "cc_pulldown_ohm": 5100,
+    "via_drill_mm": 0.3,
+    "via_outer_diameter_mm": 0.4,
+    "via_count": 28
   },
   "netlist": {
     "VBUS": [
@@ -239,6 +242,7 @@
     "J2 的 3V3 仅作逻辑电平参考或给小电流负载；LDO 在 500mA 时耗散约 0.85W，SOT-23-3 需降额或改用更大封装。",
     "CH340C 的 R232 直接接 GND，确保 UART 非反相；8# OUT#、CTS#/DSR#/RI#/DCD# 不连接。",
     "tscircuit 会把 J1.VBUS1/VBUS2 单独标成 Net-(J1-VBUS1)，但 PCB 上已并入 VBUS；DRC 0 未连接、0 原理图一致性问题。VBUS 电源驱动属性在 UART 实例上放在 J1.VBUS_A9（pin13，位于 VBUS 网）以满足 KiCad ERC，不修改共享 SmdUsbC 组件。",
-    "未做 USB 眼图/SI 仿真；D+/D- 走线按全速 USB 处理，量产前建议做 ESD 与眼图实测。"
+    "未做 USB 眼图/SI 仿真；D+/D- 走线按全速 USB 处理，量产前建议做 ESD 与眼图实测。",
+    "通过 board.pcbStyle 将过孔从默认 0.2mm 钻孔/0.3mm 外径改为 0.3mm 钻孔/0.4mm 外径，以符合嘉立创最小孔径 0.3mm 免费档（外径 0.4/0.45）要求；配合 minViaHoleEdgeToViaHoleEdgeClearance=0.3mm 通过 KiCad DRC 铜边间距检查。"
   ]
 }

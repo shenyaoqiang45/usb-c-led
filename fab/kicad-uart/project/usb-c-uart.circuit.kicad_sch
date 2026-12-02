@@ -2,7 +2,7 @@
   (version 20250114)
   (generator circuit-json-to-kicad)
   (generator_version 0.0.1)
-  (uuid 2e42b840-f2b6-4a12-98c4-c45588c982eb)
+  (uuid ed7c3d4a-80b5-4266-9ad7-474ffe9b4696)
   (paper
     A4
   )
@@ -28,7 +28,7 @@
     (fill
       (color 0 0 0 0)
     )
-    (uuid 8cf79a1b-4697-4052-a79f-72eb33f69e41)
+    (uuid 75597354-1717-41b8-956d-0cb3e3be8c2b)
     (property "Sheetname" "USB-C to 3V3 TTL UART"
       (id 0)
       (at 25.4 24.7 0)
@@ -51,7 +51,7 @@
     )
     (instances
       (project ""
-        (path "/2e42b840-f2b6-4a12-98c4-c45588c982eb"
+        (path "/ed7c3d4a-80b5-4266-9ad7-474ffe9b4696"
           (page "2")
         )
       )

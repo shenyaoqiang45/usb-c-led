@@ -24,7 +24,11 @@ export default () => (
     minTraceToHoleEdgeClearance="0.2mm"
     minTraceToPadEdgeClearance="0.2mm"
     minViaEdgeToPadEdgeClearance="0.2mm"
-    minViaHoleEdgeToViaHoleEdgeClearance="0.2mm"
+    minViaHoleEdgeToViaHoleEdgeClearance="0.3mm"
+    pcbStyle={{
+      viaHoleDiameter: "0.3mm",
+      viaPadDiameter: "0.4mm",
+    }}
   >
     <schematicsheet name="Main" displayName="USB-C to 3V3 TTL UART">
       {/* USB-C receptacle: both orientation pairs wired, SBU unused. */}
