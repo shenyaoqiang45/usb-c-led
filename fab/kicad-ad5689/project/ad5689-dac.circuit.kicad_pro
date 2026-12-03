@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "head": {
+    "generator": "circuit-json-to-kicad",
+    "generator_version": "0.0.1",
+    "project_name": "ad5689-dac.circuit",
+    "created": "2026-12-03T09:48:20.248Z",
+    "modified": "2026-12-03T09:48:20.248Z"
+  },
+  "meta": {
+    "version": 1
+  },
+  "text_variables": {},
+  "libraries": {
+    "pinned_symbol_libs": [],
+    "pinned_footprint_libs": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "meta": {
+      "version": 0
+    }
+  },
+  "erc": {
+    "meta": {
+      "version": 0
+    },
+    "erc_exclusions": []
+  },
+  "net_settings": {
+    "meta": {
+      "version": 3
+    },
+    "last_net_id": 0,
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.1,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "clearance": 0.2
+      }
+    ],
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "page_layout_descr_file": "",
+    "last_paths": {}
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "last_opened_files": [
+      "ad5689-dac.circuit.kicad_sch"
+    ]
+  },
+  "board": {
+    "meta": {
+      "version": 1
+    },
+    "design_settings": {
+      "rules": {
+        "min_via_annular_width": 0.05000000000000002,
+        "min_hole_clearance": 0.2,
+        "min_via_diameter": 0.4,
+        "min_track_width": 0.1,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.2
+      }
+    },
+    "last_opened_board": "ad5689-dac.circuit.kicad_pcb"
+  },
+  "sheets": [
+    [
+      "0c9802e9-80ad-4b9b-a5ea-e151b69d7393",
+      "Root"
+    ],
+    [
+      "607465c5-c45c-476d-8b0e-a4ed3d7b7d46",
+      "AD5689 Dual 16-bit SPI DAC"
+    ]
+  ]
+}

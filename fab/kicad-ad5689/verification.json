@@ -1,0 +1,375 @@
+{
+  "generated_at": "2026-12-03T09:49:10.000Z",
+  "source": "ad5689-dac.circuit.tsx",
+  "kicad_project": "fab/kicad-ad5689/project/ad5689-dac.circuit.kicad_pro",
+  "topology": {
+    "dac": "AD5689RARUZ (JLCPCB C495345), dual 16-bit nanoDAC+, internal 2.5V reference, +/-2 LSB INL",
+    "output_span": "0..2.5V on both channels (GAIN tied to GND)",
+    "reference": "internal 2.5V, 100nF bypass on VREF pin",
+    "power": "host 3.3V on VDD and VLOGIC; 10uF + 100nF decoupling",
+    "control": "RSTSEL high via 1k -> midscale power-up; RESET high via 1k -> inactive; LDAC 10k pull-up + host pin",
+    "output_filter": "100R series + 1nF to GND per channel",
+    "headers": "J1 1x8: 1=PWR3V3 2=COM 3=SYNC 4=SCLK 5=SDIN 6=SDO 7=LDAC 8=RESET; J2 1x3: 1=VOUTA 2=VOUTB 3=GND"
+  },
+  "electrical": {
+    "resolution_bits": 16,
+    "channels": 2,
+    "vref_v": 2.5,
+    "gain": 1,
+    "output_span_v": [
+      0,
+      2.5
+    ],
+    "lsb_uv": 38.15,
+    "supply_v": 3.3,
+    "settling_time_typ_us": 5,
+    "slew_rate_v_per_us": 0.8,
+    "inl_lsb_max": 2,
+    "interface": "24-bit SPI up to 50MHz",
+    "via_drill_mm": 0.3,
+    "via_outer_diameter_mm": 0.4,
+    "signal_via_count": 22,
+    "header_hole_mm": 1.0
+  },
+  "netlist": {
+    "PWR3V3": [
+      [
+        "C2",
+        "pin1"
+      ],
+      [
+        "C3",
+        "pin1"
+      ],
+      [
+        "J1",
+        "PWR3V3"
+      ],
+      [
+        "R1",
+        "pin1"
+      ],
+      [
+        "R2",
+        "pin1"
+      ],
+      [
+        "R3",
+        "pin1"
+      ],
+      [
+        "U1",
+        "VDD"
+      ],
+      [
+        "U1",
+        "VLOGIC"
+      ]
+    ],
+    "COM": [
+      [
+        "C1",
+        "pin2"
+      ],
+      [
+        "C2",
+        "pin2"
+      ],
+      [
+        "C3",
+        "pin2"
+      ],
+      [
+        "C4",
+        "pin2"
+      ],
+      [
+        "C5",
+        "pin2"
+      ],
+      [
+        "J1",
+        "COM"
+      ],
+      [
+        "J2",
+        "GND"
+      ],
+      [
+        "U1",
+        "GAIN"
+      ],
+      [
+        "U1",
+        "GND"
+      ]
+    ],
+    "SYNC": [
+      [
+        "J1",
+        "SYNC"
+      ],
+      [
+        "U1",
+        "SYNC"
+      ]
+    ],
+    "SCLK": [
+      [
+        "J1",
+        "SCLK"
+      ],
+      [
+        "U1",
+        "SCLK"
+      ]
+    ],
+    "SDIN": [
+      [
+        "J1",
+        "SDIN"
+      ],
+      [
+        "U1",
+        "SDIN"
+      ]
+    ],
+    "SDO": [
+      [
+        "J1",
+        "SDO"
+      ],
+      [
+        "U1",
+        "SDO"
+      ]
+    ],
+    "LDAC": [
+      [
+        "J1",
+        "LDAC"
+      ],
+      [
+        "R3",
+        "pin2"
+      ],
+      [
+        "U1",
+        "LDAC"
+      ]
+    ],
+    "RESET": [
+      [
+        "J1",
+        "RESET"
+      ],
+      [
+        "R1",
+        "pin2"
+      ],
+      [
+        "U1",
+        "RESET"
+      ]
+    ],
+    "NREF": [
+      [
+        "C1",
+        "pin1"
+      ],
+      [
+        "U1",
+        "VREF"
+      ]
+    ],
+    "DACA_RAW": [
+      [
+        "R4",
+        "pin1"
+      ],
+      [
+        "U1",
+        "VOUTA"
+      ]
+    ],
+    "DACB_RAW": [
+      [
+        "R5",
+        "pin1"
+      ],
+      [
+        "U1",
+        "VOUTB"
+      ]
+    ],
+    "RSTSEL": [
+      [
+        "R2",
+        "pin2"
+      ],
+      [
+        "U1",
+        "RSTSEL"
+      ]
+    ],
+    "OUT_A": [
+      [
+        "C4",
+        "pin1"
+      ],
+      [
+        "J2",
+        "VOUTA"
+      ],
+      [
+        "R4",
+        "pin2"
+      ]
+    ],
+    "OUT_B": [
+      [
+        "C5",
+        "pin1"
+      ],
+      [
+        "J2",
+        "VOUTB"
+      ],
+      [
+        "R5",
+        "pin2"
+      ]
+    ]
+  },
+  "net_checks": {
+    "PWR3V3": {
+      "pass": true,
+      "pins": [
+        "C2.pin1",
+        "C3.pin1",
+        "J1.PWR3V3",
+        "R1.pin1",
+        "R2.pin1",
+        "R3.pin1",
+        "U1.VDD",
+        "U1.VLOGIC"
+      ]
+    },
+    "COM": {
+      "pass": true,
+      "pins": [
+        "C1.pin2",
+        "C2.pin2",
+        "C3.pin2",
+        "C4.pin2",
+        "C5.pin2",
+        "J1.COM",
+        "J2.GND",
+        "U1.GAIN",
+        "U1.GND"
+      ]
+    },
+    "SYNC": {
+      "pass": true,
+      "pins": [
+        "J1.SYNC",
+        "U1.SYNC"
+      ]
+    },
+    "SCLK": {
+      "pass": true,
+      "pins": [
+        "J1.SCLK",
+        "U1.SCLK"
+      ]
+    },
+    "SDIN": {
+      "pass": true,
+      "pins": [
+        "J1.SDIN",
+        "U1.SDIN"
+      ]
+    },
+    "SDO": {
+      "pass": true,
+      "pins": [
+        "J1.SDO",
+        "U1.SDO"
+      ]
+    },
+    "LDAC": {
+      "pass": true,
+      "pins": [
+        "J1.LDAC",
+        "R3.pin2",
+        "U1.LDAC"
+      ]
+    },
+    "RESET": {
+      "pass": true,
+      "pins": [
+        "J1.RESET",
+        "R1.pin2",
+        "U1.RESET"
+      ]
+    },
+    "NREF": {
+      "pass": true,
+      "pins": [
+        "C1.pin1",
+        "U1.VREF"
+      ]
+    },
+    "DACA_RAW": {
+      "pass": true,
+      "pins": [
+        "R4.pin1",
+        "U1.VOUTA"
+      ]
+    },
+    "DACB_RAW": {
+      "pass": true,
+      "pins": [
+        "R5.pin1",
+        "U1.VOUTB"
+      ]
+    },
+    "RSTSEL": {
+      "pass": true,
+      "pins": [
+        "R2.pin2",
+        "U1.RSTSEL"
+      ]
+    },
+    "OUT_A": {
+      "pass": true,
+      "pins": [
+        "C4.pin1",
+        "J2.VOUTA",
+        "R4.pin2"
+      ]
+    },
+    "OUT_B": {
+      "pass": true,
+      "pins": [
+        "C5.pin1",
+        "J2.VOUTB",
+        "R5.pin2"
+      ]
+    }
+  },
+  "kicad_validation": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0
+  },
+  "notes": [
+    "Topology follows AR10 V1 sheet 7 (single-device subset): GAIN to GND, RSTSEL/RESET pulled high, host-supplied rails.",
+    "Ground truth uses external-reference AD5689B (2.5V from a filtered rail); this module uses the pin-compatible internal-reference AD5689R because the external-reference variant is not stocked at JLCPCB. Output span and pinout are identical.",
+    "tscircuit auto-marks nets beginning with V as power symbols; nets are named NREF/OUT_A/OUT_B to avoid spurious KiCad ERC errors.",
+    "Only J1 declares providesGround on the COM net; J2 GND pin is a plain label to avoid a power-output-to-power-output ERC conflict.",
+    "ERC/DRC checked with --severity-error: both 0 violations.",
+    "All 22 signal vias are 0.3mm drill / 0.4mm outer, matching the JLCPCB free hole-size tier."
+  ]
+}
