@@ -9,6 +9,7 @@ const pinLabels = {
 const pinAttributes = {
   pin1: { requiresGround: true },
   pin2: { isOutput: true, providesPower: true, providesVoltage: "3.3V" },
+  pin3: { requiresPower: true },
 } as const
 
 /**

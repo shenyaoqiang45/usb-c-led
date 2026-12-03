@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "head": {
+    "generator": "circuit-json-to-kicad",
+    "generator_version": "0.0.1",
+    "project_name": "mcp33131d-adc.circuit",
+    "created": "2026-12-03T07:20:12.089Z",
+    "modified": "2026-12-03T07:20:12.089Z"
+  },
+  "meta": {
+    "version": 1
+  },
+  "text_variables": {},
+  "libraries": {
+    "pinned_symbol_libs": [],
+    "pinned_footprint_libs": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "meta": {
+      "version": 0
+    }
+  },
+  "erc": {
+    "meta": {
+      "version": 0
+    },
+    "erc_exclusions": []
+  },
+  "net_settings": {
+    "meta": {
+      "version": 3
+    },
+    "last_net_id": 0,
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.1,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "clearance": 0.2
+      }
+    ],
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "page_layout_descr_file": "",
+    "last_paths": {}
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "last_opened_files": [
+      "mcp33131d-adc.circuit.kicad_sch"
+    ]
+  },
+  "board": {
+    "meta": {
+      "version": 1
+    },
+    "design_settings": {
+      "rules": {
+        "min_via_annular_width": 0.05000000000000002,
+        "min_hole_clearance": 0.2,
+        "min_via_diameter": 0.4,
+        "min_track_width": 0.1,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.2
+      }
+    },
+    "last_opened_board": "mcp33131d-adc.circuit.kicad_pcb"
+  },
+  "sheets": [
+    [
+      "9ba288b1-8a81-416a-9855-0c4f5ba3f2a3",
+      "Root"
+    ],
+    [
+      "e2f65e9d-7abb-4f9a-af76-59443a7bcb39",
+      "MCP33131D 16-bit ADC Module"
+    ]
+  ]
+}

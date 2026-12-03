@@ -1,0 +1,31 @@
+* Analog Canvas-style transient experiment for MCP33131D AFE settling.
+* Entry file: LTspice.exe -b testbench_tran.spice
+.include circuit.spice
+
+VREF VREF 0 DC 4.096
+VIN VIN 0 PULSE(0 4.096 0 1n 1n 1u 2u)
+XAFE VIN VREF VOUTP VOUTN DOPP DONN ERRp ERRn GND ADA4940_AFE
+
+* ADC sampling capacitors close at t=0: worst-case 0 V sample to full-scale step.
+VSW SWCTL 0 PULSE(0 5 0 1n 1n 1u 2u)
+.model SWADC SW(Ron=200 Roff=1G Vt=1 Vh=0)
+S1 VOUTP CAP1 SWCTL 0 SWADC
+S2 VOUTN CAP2 SWCTL 0 SWADC
+C3 CAP1 0 31p
+C4 CAP2 0 31p
+.ic V(CAP1)=0 V(CAP2)=0
+
+* Error at the sampled capacitors (what the SAR actually holds).
+EERRCP ERRCAP_P 0 CAP1 DOPP 1
+EERRCN ERRCAP_N 0 CAP2 DONN 1
+
+.tran 0 1u 0 0.1n
+
+* 1/2 LSB at VREF=4.096V differential FSR=8.192V -> 62.5uV.
+* @spec settle_err_p <= 62.5u unit=V group="16-bit settling"
+.meas tran settle_err_p MAX ABS(v(ERRCAP_P)) FROM=249n TO=251n
+
+* @spec settle_err_n <= 62.5u unit=V group="16-bit settling"
+.meas tran settle_err_n MAX ABS(v(ERRCAP_N)) FROM=249n TO=251n
+
+.end

@@ -1,0 +1,75 @@
+{
+  "runId": "ltspice-20261203T070419Z",
+  "preparedId": "mcp33131d-afe-v1",
+  "inputDigest": "ef4d76dd7d18e45385dee425a289616296e395a45f66662a3262e9d6cdc3d039",
+  "simulator": "LTspice 26.1.1",
+  "inputs": [
+    "circuit.spice",
+    "testbench_ac.spice",
+    "testbench_tran.spice"
+  ],
+  "results": [
+    {
+      "source": "testbench_ac.spice",
+      "line": 12,
+      "text": "* @spec gain_db range -0.1 0.1 unit=dB group=\"AFE bandwidth\"",
+      "measurement": "gain_db",
+      "value": -8.29829738747e-06,
+      "unit": "dB",
+      "condition": {
+        "kind": "range",
+        "min": -0.1,
+        "max": 0.1
+      },
+      "group": "AFE bandwidth",
+      "judgment": "pass",
+      "reason": "satisfied"
+    },
+    {
+      "source": "testbench_ac.spice",
+      "line": 15,
+      "text": "* @spec fc range 5e6 9e6 unit=Hz group=\"AFE bandwidth\"",
+      "measurement": "fc",
+      "value": 7234848.09955,
+      "unit": "Hz",
+      "condition": {
+        "kind": "range",
+        "min": 5000000.0,
+        "max": 9000000.0
+      },
+      "group": "AFE bandwidth",
+      "judgment": "pass",
+      "reason": "satisfied"
+    },
+    {
+      "source": "testbench_tran.spice",
+      "line": 25,
+      "text": "* @spec settle_err_p <= 62.5u unit=V group=\"16-bit settling\"",
+      "measurement": "settle_err_p",
+      "value": 5.66478229303e-05,
+      "unit": "V",
+      "condition": {
+        "kind": "<=",
+        "value": 6.25e-05
+      },
+      "group": "16-bit settling",
+      "judgment": "pass",
+      "reason": "satisfied"
+    },
+    {
+      "source": "testbench_tran.spice",
+      "line": 28,
+      "text": "* @spec settle_err_n <= 62.5u unit=V group=\"16-bit settling\"",
+      "measurement": "settle_err_n",
+      "value": 5.22759619344e-05,
+      "unit": "V",
+      "condition": {
+        "kind": "<=",
+        "value": 6.25e-05
+      },
+      "group": "16-bit settling",
+      "judgment": "pass",
+      "reason": "satisfied"
+    }
+  ]
+}

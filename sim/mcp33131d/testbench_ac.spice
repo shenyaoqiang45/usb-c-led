@@ -1,0 +1,18 @@
+* Analog Canvas-style AC experiment for MCP33131D AFE.
+* Entry file: LTspice.exe -b testbench_ac.spice
+.include circuit.spice
+
+VREF VREF 0 DC 4.096
+VIN VIN 0 DC 2.048 AC 1
+XAFE VIN VREF VOUTP VOUTN DOPP DONN ERRp ERRn GND ADA4940_AFE
+EDIFF DIFF 0 VOUTP VOUTN 1
+
+.ac dec 20 1k 100Meg
+
+* @spec gain_db range -0.1 0.1 unit=dB group="AFE bandwidth"
+.meas ac gain_db FIND mag(v(DIFF)/v(VIN)) AT=10k
+
+* @spec fc range 5e6 9e6 unit=Hz group="AFE bandwidth"
+.meas ac fc WHEN mag(v(DIFF)/v(VIN))=0.70710678
+
+.end

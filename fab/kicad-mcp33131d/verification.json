@@ -1,0 +1,560 @@
+{
+  "generated_at": "2026-12-03T07:21:00.000Z",
+  "source": "mcp33131d-adc.circuit.tsx",
+  "kicad_project": "fab/kicad-mcp33131d/project/mcp33131d-adc.circuit.kicad_pro",
+  "topology": {
+    "adc": "MCP33131D-10-E/MS (JLCPCB C635978), 16-bit 1 Msps differential SAR",
+    "reference": "MCP1501T-40E/CHY (C510879), 4.096V, 0.1%, 50ppm/C",
+    "afe": "ADA4940-1ARZ (C459899), single-ended to differential, gain 1, VOCM=REF/2",
+    "filter": "22 ohm + 1nF NPO per input, fc=7.23MHz, SPICE settling <1/2 LSB at 250ns",
+    "supplies": "PWR5 host input; ANA1V8 via AP2204K-1.8; IO_3V3 via ME6211A33",
+    "headers": "J1 1x8 digital: 1=PWR5 2=COM 3=CNVST 4=SCLK 5=SDO 6=SDI 7=IO_3V3 8=COM; J2 1x2 analog: 1=VIN 2=COM"
+  },
+  "electrical": {
+    "vref_v": 4.096,
+    "avdd_v": 1.8,
+    "dvio_v": 3.3,
+    "board_supply_v": 5,
+    "lsb_differential_uv": 125,
+    "half_lsb_uv": 62.5,
+    "anti_alias_r_ohm": 22,
+    "anti_alias_c_nf": 1,
+    "fc_mhz": 7.235,
+    "adc_input_noise_uvrms": 102.7,
+    "driver_noise_uvrms": 13.1,
+    "via_drill_mm": 0.3,
+    "via_outer_diameter_mm": 0.4,
+    "via_count": 36
+  },
+  "netlist": {
+    "PWR5": [
+      [
+        "C5",
+        "pin1"
+      ],
+      [
+        "J1",
+        "5V"
+      ],
+      [
+        "U2",
+        "VS_POS"
+      ],
+      [
+        "U4",
+        "N_SHDN"
+      ],
+      [
+        "U4",
+        "VDD"
+      ],
+      [
+        "U5",
+        "EN"
+      ],
+      [
+        "U5",
+        "VIN"
+      ],
+      [
+        "U6",
+        "VIN"
+      ]
+    ],
+    "COM": [
+      [
+        "C1",
+        "pin2"
+      ],
+      [
+        "C2",
+        "pin2"
+      ],
+      [
+        "C3",
+        "pin2"
+      ],
+      [
+        "C4",
+        "pin2"
+      ],
+      [
+        "C5",
+        "pin2"
+      ],
+      [
+        "C6",
+        "pin2"
+      ],
+      [
+        "C7",
+        "pin2"
+      ],
+      [
+        "C8",
+        "pin2"
+      ],
+      [
+        "J1",
+        "GND"
+      ],
+      [
+        "J1",
+        "GND2"
+      ],
+      [
+        "J2",
+        "AGND"
+      ],
+      [
+        "R3",
+        "pin1"
+      ],
+      [
+        "R8",
+        "pin2"
+      ],
+      [
+        "U1",
+        "GND"
+      ],
+      [
+        "U2",
+        "N_DISABLE"
+      ],
+      [
+        "U2",
+        "VS_NEG"
+      ],
+      [
+        "U4",
+        "GND1"
+      ],
+      [
+        "U4",
+        "GND2"
+      ],
+      [
+        "U4",
+        "GND3"
+      ],
+      [
+        "U5",
+        "GND"
+      ],
+      [
+        "U6",
+        "VSS"
+      ]
+    ],
+    "CNVST": [
+      [
+        "J1",
+        "CNVST"
+      ],
+      [
+        "U1",
+        "CNVST"
+      ]
+    ],
+    "SCLK": [
+      [
+        "J1",
+        "SCLK"
+      ],
+      [
+        "U1",
+        "SCLK"
+      ]
+    ],
+    "SDO": [
+      [
+        "J1",
+        "SDO"
+      ],
+      [
+        "U1",
+        "SDO"
+      ]
+    ],
+    "SDI": [
+      [
+        "J1",
+        "SDI"
+      ],
+      [
+        "U1",
+        "SDI"
+      ]
+    ],
+    "IO_3V3": [
+      [
+        "C7",
+        "pin1"
+      ],
+      [
+        "C8",
+        "pin1"
+      ],
+      [
+        "J1",
+        "3V3"
+      ],
+      [
+        "U1",
+        "DVIO"
+      ],
+      [
+        "U6",
+        "VOUT"
+      ]
+    ],
+    "ANALOG_IN": [
+      [
+        "J2",
+        "VIN"
+      ],
+      [
+        "R1",
+        "pin1"
+      ]
+    ],
+    "REF4V": [
+      [
+        "C4",
+        "pin1"
+      ],
+      [
+        "R7",
+        "pin1"
+      ],
+      [
+        "U1",
+        "VREF"
+      ],
+      [
+        "U4",
+        "OUT"
+      ]
+    ],
+    "ANA1V8": [
+      [
+        "C6",
+        "pin1"
+      ],
+      [
+        "U1",
+        "AVDD"
+      ],
+      [
+        "U5",
+        "VOUT"
+      ]
+    ],
+    "AIN_POS": [
+      [
+        "C1",
+        "pin1"
+      ],
+      [
+        "R5",
+        "pin2"
+      ],
+      [
+        "U1",
+        "AIN_POS"
+      ]
+    ],
+    "AIN_NEG": [
+      [
+        "C2",
+        "pin1"
+      ],
+      [
+        "R6",
+        "pin2"
+      ],
+      [
+        "U1",
+        "AIN_NEG"
+      ]
+    ],
+    "IN_POS_FB": [
+      [
+        "R1",
+        "pin2"
+      ],
+      [
+        "R2",
+        "pin2"
+      ],
+      [
+        "U2",
+        "IN_POS"
+      ]
+    ],
+    "IN_NEG_FB": [
+      [
+        "R3",
+        "pin2"
+      ],
+      [
+        "R4",
+        "pin2"
+      ],
+      [
+        "U2",
+        "IN_NEG"
+      ]
+    ],
+    "COMMON_MODE": [
+      [
+        "C3",
+        "pin1"
+      ],
+      [
+        "R7",
+        "pin2"
+      ],
+      [
+        "R8",
+        "pin1"
+      ],
+      [
+        "U2",
+        "VOCM"
+      ]
+    ],
+    "DRV_POS": [
+      [
+        "R2",
+        "pin1"
+      ],
+      [
+        "R5",
+        "pin1"
+      ],
+      [
+        "U2",
+        "OUT_POS"
+      ]
+    ],
+    "DRV_NEG": [
+      [
+        "R4",
+        "pin1"
+      ],
+      [
+        "R6",
+        "pin1"
+      ],
+      [
+        "U2",
+        "OUT_NEG"
+      ]
+    ]
+  },
+  "net_checks": {
+    "PWR5": {
+      "pass": true,
+      "pins": [
+        "C5.pin1",
+        "J1.5V",
+        "U2.VS_POS",
+        "U4.N_SHDN",
+        "U4.VDD",
+        "U5.EN",
+        "U5.VIN",
+        "U6.VIN"
+      ]
+    },
+    "COM": {
+      "pass": true,
+      "pins": [
+        "C1.pin2",
+        "C2.pin2",
+        "C3.pin2",
+        "C4.pin2",
+        "C5.pin2",
+        "C6.pin2",
+        "C7.pin2",
+        "C8.pin2",
+        "J1.GND",
+        "J1.GND2",
+        "J2.AGND",
+        "R3.pin1",
+        "R8.pin2",
+        "U1.GND",
+        "U2.N_DISABLE",
+        "U2.VS_NEG",
+        "U4.GND1",
+        "U4.GND2",
+        "U4.GND3",
+        "U5.GND",
+        "U6.VSS"
+      ]
+    },
+    "CNVST": {
+      "pass": true,
+      "pins": [
+        "J1.CNVST",
+        "U1.CNVST"
+      ]
+    },
+    "SCLK": {
+      "pass": true,
+      "pins": [
+        "J1.SCLK",
+        "U1.SCLK"
+      ]
+    },
+    "SDO": {
+      "pass": true,
+      "pins": [
+        "J1.SDO",
+        "U1.SDO"
+      ]
+    },
+    "SDI": {
+      "pass": true,
+      "pins": [
+        "J1.SDI",
+        "U1.SDI"
+      ]
+    },
+    "IO_3V3": {
+      "pass": true,
+      "pins": [
+        "C7.pin1",
+        "C8.pin1",
+        "J1.3V3",
+        "U1.DVIO",
+        "U6.VOUT"
+      ]
+    },
+    "ANALOG_IN": {
+      "pass": true,
+      "pins": [
+        "J2.VIN",
+        "R1.pin1"
+      ]
+    },
+    "REF4V": {
+      "pass": true,
+      "pins": [
+        "C4.pin1",
+        "R7.pin1",
+        "U1.VREF",
+        "U4.OUT"
+      ]
+    },
+    "ANA1V8": {
+      "pass": true,
+      "pins": [
+        "C6.pin1",
+        "U1.AVDD",
+        "U5.VOUT"
+      ]
+    },
+    "AIN_POS": {
+      "pass": true,
+      "pins": [
+        "C1.pin1",
+        "R5.pin2",
+        "U1.AIN_POS"
+      ]
+    },
+    "AIN_NEG": {
+      "pass": true,
+      "pins": [
+        "C2.pin1",
+        "R6.pin2",
+        "U1.AIN_NEG"
+      ]
+    },
+    "IN_POS_FB": {
+      "pass": true,
+      "pins": [
+        "R1.pin2",
+        "R2.pin2",
+        "U2.IN_POS"
+      ]
+    },
+    "IN_NEG_FB": {
+      "pass": true,
+      "pins": [
+        "R3.pin2",
+        "R4.pin2",
+        "U2.IN_NEG"
+      ]
+    },
+    "COMMON_MODE": {
+      "pass": true,
+      "pins": [
+        "C3.pin1",
+        "R7.pin2",
+        "R8.pin1",
+        "U2.VOCM"
+      ]
+    },
+    "DRV_POS": {
+      "pass": true,
+      "pins": [
+        "R2.pin1",
+        "R5.pin1",
+        "U2.OUT_POS"
+      ]
+    },
+    "DRV_NEG": {
+      "pass": true,
+      "pins": [
+        "R4.pin1",
+        "R6.pin1",
+        "U2.OUT_NEG"
+      ]
+    }
+  },
+  "kicad_validation": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0
+  },
+  "spice": {
+    "engine": "LTspice 26.1.1",
+    "method": "Analog Canvas-style fixture: circuit.spice DUT + two experiments + @spec annotations",
+    "specs": {
+      "gain_db": {
+        "value": -8.3e-06,
+        "limit": "-0.1..0.1 dB",
+        "pass": true
+      },
+      "fc_hz": {
+        "value": 7234848.1,
+        "limit": "5e6..9e6 Hz",
+        "pass": true
+      },
+      "settle_err_p_v": {
+        "value": 5.6648e-05,
+        "limit": "<=62.5e-6 V",
+        "pass": true
+      },
+      "settle_err_n_v": {
+        "value": 5.2276e-05,
+        "limit": "<=62.5e-6 V",
+        "pass": true
+      }
+    },
+    "evidence": "sim/mcp33131d/"
+  },
+  "notes": [
+    "ERC/DRC 均以 --severity-error 为准，0 error；0 未连接、0 原理图一致性问题。",
+    "tscircuit 会把以 V 开头的网络名自动标记为电源并生成电源符号；本设计把电源/地网络改名为 PWR5/COM/REF4V/ANA1V8/IO_3V3，避免悬空电源符号导致 ERC 误报。",
+    "模拟输入与共模网络同样改用 ANALOG_IN/COMMON_MODE，避免被误判为电源；原理图标号仍保留 VIN/VOCM 语义。",
+    "数据手册参考 RC 为 22Ω+1.7nF；SPICE 显示其 250ns 建立误差约 3.1mV，改为 22Ω+1nF 后误差约 56.6µV/52.3µV，满足 1/2 LSB=62.5µV。",
+    "滤波转折 7.23MHz 高于数据手册参考 4.26MHz；ADA4940-1 GBW 260MHz > 5×fc，满足驱动器带宽要求。",
+    "SPICE 中的 FDA 是行为模型，验证拓扑/带宽/建立时间；器件噪声、GBW、THD 用数据手册参数另行核算。",
+    "该模块定位 <=100kHz 高精度输入；ADA4940-1 在 1MHz 时 THD -96dBc，不满足相对 ADC 低 10dB 的要求。",
+    "过孔统一 0.3mm 钻孔/0.4mm 外径，符合嘉立创最小孔径免费档。"
+  ]
+}
