@@ -1,0 +1,106 @@
+{
+  "runId": "ltspice-20261203T090340Z",
+  "preparedId": "mcp6d11-afe-v1",
+  "inputDigest": "2e1c66944aed4a2bb47435c6215247054e1c0bbc06945aec1dccc1a86780ca52",
+  "simulator": "LTspice 26.1.1",
+  "inputs": [
+    "circuit.spice",
+    "testbench_ac.spice",
+    "testbench_tran.spice",
+    "testbench_tran_control.spice"
+  ],
+  "results": [
+    {
+      "source": "testbench_ac.spice",
+      "line": 19,
+      "text": "* @spec gain_db range 10.1 10.7 unit=dB group=\"gain 3.33\"",
+      "measurement": "gain_db",
+      "value": 10.4575740759,
+      "unit": "dB",
+      "condition": {
+        "kind": "range",
+        "min": 10.1,
+        "max": 10.7
+      },
+      "group": "gain 3.33",
+      "judgment": "pass",
+      "reason": "satisfied"
+    },
+    {
+      "source": "testbench_ac.spice",
+      "line": 22,
+      "text": "* @spec fc range 15Meg 30Meg unit=Hz group=\"AFE bandwidth\"",
+      "measurement": "fc",
+      "value": 20806018.5925,
+      "unit": "Hz",
+      "condition": {
+        "kind": "range",
+        "min": 15000000.0,
+        "max": 30000000.0
+      },
+      "group": "AFE bandwidth",
+      "judgment": "pass",
+      "reason": "satisfied"
+    },
+    {
+      "source": "testbench_tran.spice",
+      "line": 26,
+      "text": "* @spec settle_err_p <= 50.35u unit=V group=\"16-bit settling\"",
+      "measurement": "settle_err_p",
+      "value": 3.81725762111e-11,
+      "unit": "V",
+      "condition": {
+        "kind": "<=",
+        "value": 5.035e-05
+      },
+      "group": "16-bit settling",
+      "judgment": "pass",
+      "reason": "satisfied"
+    },
+    {
+      "source": "testbench_tran.spice",
+      "line": 28,
+      "text": "* @spec settle_err_n <= 50.35u unit=V group=\"16-bit settling\"",
+      "measurement": "settle_err_n",
+      "value": 3.81392833982e-11,
+      "unit": "V",
+      "condition": {
+        "kind": "<=",
+        "value": 5.035e-05
+      },
+      "group": "16-bit settling",
+      "judgment": "pass",
+      "reason": "satisfied"
+    },
+    {
+      "source": "testbench_tran_control.spice",
+      "line": 26,
+      "text": "* @spec control_err_p >= 50.35u unit=V group=\"control: slow driver must fail\"",
+      "measurement": "control_err_p",
+      "value": 0.0361149795353,
+      "unit": "V",
+      "condition": {
+        "kind": ">=",
+        "value": 5.035e-05
+      },
+      "group": "control: slow driver must fail",
+      "judgment": "pass",
+      "reason": "satisfied"
+    },
+    {
+      "source": "testbench_tran_control.spice",
+      "line": 28,
+      "text": "* @spec control_err_n >= 50.35u unit=V group=\"control: slow driver must fail\"",
+      "measurement": "control_err_n",
+      "value": 0.0361150018871,
+      "unit": "V",
+      "condition": {
+        "kind": ">=",
+        "value": 5.035e-05
+      },
+      "group": "control: slow driver must fail",
+      "judgment": "pass",
+      "reason": "satisfied"
+    }
+  ]
+}

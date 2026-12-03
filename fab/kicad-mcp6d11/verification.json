@@ -1,0 +1,396 @@
+{
+  "generated_at": "2026-12-03T09:18:37.000Z",
+  "source": "mcp33131d-mcp6d11.circuit.tsx",
+  "kicad_project": "fab/kicad-mcp6d11/project/mcp33131d-mcp6d11.circuit.kicad_pro",
+  "topology": {
+    "adc": "MCP33131D-10-E/MS (JLCPCB C635978), 16-bit 1 Msps differential SAR",
+    "driver": "MCP6D11-E/MG (C635245), fully differential, Rf/Rg=10k/3k -> gain 3.3333",
+    "vref": "host 3.3V rail, shared with MCP6D11 VDD",
+    "avdd_dvio": "host 1.8V rail",
+    "vocm": "10k/10k divider from 3.3V -> 1.65V, 1uF bypass",
+    "input_filter": "33 ohm series only; C100/C102 DNP per AR10 sheet 8",
+    "headers": "J1 1x8: 1=3V3 2=COM 3=CNVST 4=SCLK 5=SDO 6=SDI 7=1V8 8=COM; J2 1x2: VIN/AGND"
+  },
+  "electrical": {
+    "gain": 3.3333,
+    "vref_v": 3.3,
+    "avdd_v": 1.8,
+    "dvio_v": 1.8,
+    "vocm_v": 1.65,
+    "analog_input_fullscale_v": 0.495,
+    "differential_fsr_v": 6.6,
+    "lsb_uv": 100.7,
+    "half_lsb_uv": 50.35,
+    "series_resistor_ohm": 33,
+    "shunt_capacitor": "DNP",
+    "via_drill_mm": 0.3,
+    "via_outer_diameter_mm": 0.4
+  },
+  "netlist": {
+    "PWR3V3": [
+      [
+        "C2",
+        "pin1"
+      ],
+      [
+        "C4",
+        "pin1"
+      ],
+      [
+        "J1",
+        "3V3"
+      ],
+      [
+        "R7",
+        "pin1"
+      ],
+      [
+        "U1",
+        "VREF"
+      ],
+      [
+        "U2",
+        "VDD1"
+      ],
+      [
+        "U2",
+        "VDD2"
+      ],
+      [
+        "U2",
+        "VDD3"
+      ],
+      [
+        "U2",
+        "VDD4"
+      ]
+    ],
+    "COM": [
+      [
+        "C1",
+        "pin2"
+      ],
+      [
+        "C2",
+        "pin2"
+      ],
+      [
+        "C3",
+        "pin2"
+      ],
+      [
+        "C4",
+        "pin2"
+      ],
+      [
+        "J1",
+        "GND"
+      ],
+      [
+        "J1",
+        "GND2"
+      ],
+      [
+        "R3",
+        "pin1"
+      ],
+      [
+        "R8",
+        "pin2"
+      ],
+      [
+        "R9",
+        "pin2"
+      ],
+      [
+        "U1",
+        "GND"
+      ],
+      [
+        "U2",
+        "EP"
+      ],
+      [
+        "U2",
+        "N_PD"
+      ],
+      [
+        "U2",
+        "VSS1"
+      ],
+      [
+        "U2",
+        "VSS2"
+      ],
+      [
+        "U2",
+        "VSS3"
+      ],
+      [
+        "U2",
+        "VSS4"
+      ]
+    ],
+    "CNVST": [
+      [
+        "J1",
+        "CNVST"
+      ],
+      [
+        "U1",
+        "CNVST"
+      ]
+    ],
+    "SCLK": [
+      [
+        "J1",
+        "SCLK"
+      ],
+      [
+        "U1",
+        "SCLK"
+      ]
+    ],
+    "SDO": [
+      [
+        "J1",
+        "SDO"
+      ],
+      [
+        "U1",
+        "SDO"
+      ]
+    ],
+    "SDI": [
+      [
+        "J1",
+        "SDI"
+      ],
+      [
+        "U1",
+        "SDI"
+      ]
+    ],
+    "IO_1V8": [
+      [
+        "C3",
+        "pin1"
+      ],
+      [
+        "J1",
+        "1V8"
+      ],
+      [
+        "U1",
+        "AVDD"
+      ],
+      [
+        "U1",
+        "DVIO"
+      ]
+    ],
+    "ANALOG_IN": [
+      [
+        "J2",
+        "VIN"
+      ],
+      [
+        "R1",
+        "pin1"
+      ]
+    ],
+    "AGND": [
+      [
+        "J2",
+        "AGND"
+      ],
+      [
+        "R9",
+        "pin1"
+      ]
+    ],
+    "AIN_POS": [
+      [
+        "R5",
+        "pin2"
+      ],
+      [
+        "U1",
+        "AIN_POS"
+      ]
+    ],
+    "AIN_NEG": [
+      [
+        "R6",
+        "pin2"
+      ],
+      [
+        "U1",
+        "AIN_NEG"
+      ]
+    ],
+    "FB_NEG": [
+      [
+        "R4",
+        "pin2"
+      ],
+      [
+        "U2",
+        "FB_NEG"
+      ]
+    ],
+    "IN_POS": [
+      [
+        "R1",
+        "pin2"
+      ],
+      [
+        "U2",
+        "IN_POS"
+      ]
+    ],
+    "IN_NEG": [
+      [
+        "R3",
+        "pin2"
+      ],
+      [
+        "U2",
+        "IN_NEG"
+      ]
+    ],
+    "FB_POS": [
+      [
+        "R2",
+        "pin2"
+      ],
+      [
+        "U2",
+        "FB_POS"
+      ]
+    ],
+    "COMMON_MODE": [
+      [
+        "C1",
+        "pin1"
+      ],
+      [
+        "R7",
+        "pin2"
+      ],
+      [
+        "R8",
+        "pin1"
+      ],
+      [
+        "U2",
+        "VOCM"
+      ]
+    ],
+    "DRV_POS": [
+      [
+        "R2",
+        "pin1"
+      ],
+      [
+        "R5",
+        "pin1"
+      ],
+      [
+        "U2",
+        "OUT_POS"
+      ]
+    ],
+    "DRV_NEG": [
+      [
+        "R4",
+        "pin1"
+      ],
+      [
+        "R6",
+        "pin1"
+      ],
+      [
+        "U2",
+        "OUT_NEG"
+      ]
+    ]
+  },
+  "kicad_validation": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0
+  },
+  "spice": {
+    "engine": "LTspice 26.1.1",
+    "method": "Analog Canvas-style: circuit.spice DUT + AC/transient/control experiments + @spec annotations",
+    "model": "datasheet-calibrated behavioral FDA: GBW 90MHz, SR 25V/us, VOCM 1.65V; not a transistor macro model",
+    "specs": {
+      "gain_db": {
+        "value": 10.4575740759,
+        "unit": "dB",
+        "condition": {
+          "kind": "range",
+          "min": 10.1,
+          "max": 10.7
+        },
+        "judgment": "pass"
+      },
+      "fc": {
+        "value": 20806018.5925,
+        "unit": "Hz",
+        "condition": {
+          "kind": "range",
+          "min": 15000000.0,
+          "max": 30000000.0
+        },
+        "judgment": "pass"
+      },
+      "settle_err_p": {
+        "value": 3.81725762111e-11,
+        "unit": "V",
+        "condition": {
+          "kind": "<=",
+          "value": 5.035e-05
+        },
+        "judgment": "pass"
+      },
+      "settle_err_n": {
+        "value": 3.81392833982e-11,
+        "unit": "V",
+        "condition": {
+          "kind": "<=",
+          "value": 5.035e-05
+        },
+        "judgment": "pass"
+      },
+      "control_err_p": {
+        "value": 0.0361149795353,
+        "unit": "V",
+        "condition": {
+          "kind": ">=",
+          "value": 5.035e-05
+        },
+        "judgment": "pass"
+      },
+      "control_err_n": {
+        "value": 0.0361150018871,
+        "unit": "V",
+        "condition": {
+          "kind": ">=",
+          "value": 5.035e-05
+        },
+        "judgment": "pass"
+      }
+    },
+    "evidence": "sim/mcp6d11/"
+  },
+  "notes": [
+    "Analog topology follows AR10 V1 sheet 8, single-channel version.",
+    "3.3V/1.8V rails are supplied by the host through J1; board omits LDO/ferrites to keep autorouter memory bounded.",
+    "tscircuit autorouter reported out-of-memory on the full LDO+ferrite version; the simplified version routes cleanly.",
+    "All via drills are 0.3mm, matching the JLCPCB free hole-size tier.",
+    "ERC/DRC are checked with --severity-error and both report 0 violations."
+  ]
+}

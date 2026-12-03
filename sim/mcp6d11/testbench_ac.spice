@@ -1,0 +1,28 @@
+* Analog Canvas-style AC experiment: MCP6D11 gain 3.33 + 33ohm no shunt cap.
+* Entry file: LTspice.exe -b testbench_ac.spice
+.include circuit.spice
+
+VREF VREF 0 DC 3.3
+VIN VIN 0 AC 1 DC 0.495
+XAFE VIN VREF VOUTP VOUTN DOPP DONN 0 MCP6D11_AC
+
+* ADC sampling capacitors during acquisition (200 ohm switch, 31 pF).
+.model SWADC SW(Ron=200 Roff=1G Vt=1 Vh=0)
+VSW SWCTL 0 DC 5
+S1 VOUTP CAP1 SWCTL 0 SWADC
+S2 VOUTN CAP2 SWCTL 0 SWADC
+C3 CAP1 0 31p
+C4 CAP2 0 31p
+
+.ac dec 20 1k 200Meg
+
+* @spec gain_db range 10.1 10.7 unit=dB group="gain 3.33"
+.meas ac gain_db FIND mag((V(DOPP)-V(DONN))/V(VIN)) AT=10k
+* Closed-loop -3dB point: 3.3333/sqrt(2) = 2.3570.
+* @spec fc range 15Meg 30Meg unit=Hz group="AFE bandwidth"
+.meas ac fc WHEN mag((V(DOPP)-V(DONN))/V(VIN))=2.3570
+
+.meas ac vp FIND mag(V(DOPP)) AT=10k
+.meas ac vn FIND mag(V(DONN)) AT=10k
+.meas ac vi FIND mag(V(VIN)) AT=10k
+.end

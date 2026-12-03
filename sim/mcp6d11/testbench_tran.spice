@@ -1,0 +1,31 @@
+* Analog Canvas-style transient experiment: 16-bit settling with 33ohm only.
+* Entry file: LTspice.exe -b testbench_tran.spice
+.include circuit.spice
+
+VREF VREF 0 DC 3.3
+* Full-scale single-ended step: 0 -> 0.99V, i.e. VOCM -> VOCM+1.65V at AIN+.
+VIN VIN 0 PULSE(0 0.99 0 0.2n 0.2n 2u 4u)
+XAFE VIN VREF VOUTP VOUTN DOPP DONN 0 MCP6D11_TRAN
+
+* SAR sampling caps start at VOCM (worst-case charge sharing at t=0).
+.model SWADC SW(Ron=200 Roff=1G Vt=1 Vh=0)
+VSW SWCTL 0 PULSE(0 5 0 0.2n 0.2n 1u 2u)
+S1 VOUTP CAP1 SWCTL 0 SWADC
+S2 VOUTN CAP2 SWCTL 0 SWADC
+C3 CAP1 0 31p
+C4 CAP2 0 31p
+.ic V(CAP1)=1.65 V(CAP2)=1.65
+
+* Error at the held sampling caps relative to the settled driver output.
+EERRCP ERRCAP_P 0 CAP1 DOPP 1
+EERRCN ERRCAP_N 0 CAP2 DONN 1
+
+.tran 0 1u 0 0.05n
+
+* 1/2 LSB at VREF=3.3V, differential FSR=6.6V -> 100.7uV LSB -> 50.35uV.
+* @spec settle_err_p <= 50.35u unit=V group="16-bit settling"
+.meas tran settle_err_p MAX ABS(v(ERRCAP_P)) FROM=249n TO=251n
+* @spec settle_err_n <= 50.35u unit=V group="16-bit settling"
+.meas tran settle_err_n MAX ABS(v(ERRCAP_N)) FROM=249n TO=251n
+
+.end

@@ -1,0 +1,7 @@
+﻿runId,source,line,measurement,value,unit,condition,judgment,reason
+ltspice-20261203T090340Z,testbench_ac.spice,19,gain_db,10.4575740759,dB,"{""kind"": ""range"", ""min"": 10.1, ""max"": 10.7}",pass,satisfied
+ltspice-20261203T090340Z,testbench_ac.spice,22,fc,20806018.5925,Hz,"{""kind"": ""range"", ""min"": 15000000.0, ""max"": 30000000.0}",pass,satisfied
+ltspice-20261203T090340Z,testbench_tran.spice,26,settle_err_p,3.81725762111e-11,V,"{""kind"": ""<="", ""value"": 5.035e-05}",pass,satisfied
+ltspice-20261203T090340Z,testbench_tran.spice,28,settle_err_n,3.81392833982e-11,V,"{""kind"": ""<="", ""value"": 5.035e-05}",pass,satisfied
+ltspice-20261203T090340Z,testbench_tran_control.spice,26,control_err_p,0.0361149795353,V,"{""kind"": "">="", ""value"": 5.035e-05}",pass,satisfied
+ltspice-20261203T090340Z,testbench_tran_control.spice,28,control_err_n,0.0361150018871,V,"{""kind"": "">="", ""value"": 5.035e-05}",pass,satisfied

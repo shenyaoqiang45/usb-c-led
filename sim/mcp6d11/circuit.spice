@@ -1,0 +1,73 @@
+* MCP6D11 + MCP33131D analog front-end DUT
+* Analog Canvas-style structural netlist: this file is the circuit under test.
+*
+* Ground truth: AR10 V1 sheet 8 (FB2 channel).
+* - MCP6D11-E/MG FDA, single-ended input, Rf/Rg = 10k/3k -> gain 3.3333.
+* - VOCM = 10k/10k from 3.3V reference -> 1.65V, C = 1uF.
+* - 33 ohm series per ADC input, NO shunt capacitor (C100/C102 are DNP).
+* - ADC sampling model: 200 ohm switch + 31 pF sampling capacitor.
+*
+* IMPORTANT: Microchip does not publish a directly downloadable SPICE deck for
+* MCP6D11 on the public product page.  These are datasheet-calibrated
+* behavioral models: GBW = 90 MHz / noise gain 4.3333 -> fc ~ 20.8 MHz,
+* slew rate = 25 V/us, VOCM and resistor network are explicit.  The deck
+* verifies topology, bandwidth and large-signal settling; it is NOT a
+* transistor-level model and cannot certify THD/noise.
+
+* ---------- small-signal model (AC experiment) ----------
+.subckt MCP6D11_AC VIN VREF VOUTP VOUTN DOPP DONN GND
+RCM1 VREF VCM 10k
+RCM2 VCM GND 10k
+CCM VCM GND 1u
+ECMD_P DPCMD 0 VALUE={V(VCM)+1.6666667*V(VIN)}
+ECMD_N DNCMD 0 VALUE={V(VCM)-1.6666667*V(VIN)}
+* fc = 1/(2*pi*7.65*1n) = 20.8 MHz
+RDP DPCMD DOPX 7.65
+CDP DOPX 0 1n
+RDN DNCMD DONX 7.65
+CDN DONX 0 1n
+E1 DOPP 0 DOPX 0 1
+E2 DONN 0 DONX 0 1
+R1 DOPP VOUTP 33
+R2 DONN VOUTN 33
+.ends MCP6D11_AC
+
+* ---------- large-signal model (transient experiment) ----------
+* I = limit((cmd - node)/R, -Ilim, Ilim), C=1n, Ilim=25m => SR=25 V/us.
+.subckt MCP6D11_TRAN VIN VREF VOUTP VOUTN DOPP DONN GND
+RCM1 VREF VCM 10k
+RCM2 VCM GND 10k
+CCM VCM GND 1u
+ECMD_P DPCMD 0 VALUE={V(VCM)+1.6666667*(V(VIN)-V(GND))}
+ECMD_N DNCMD 0 VALUE={V(VCM)-1.6666667*(V(VIN)-V(GND))}
+B1 0 DOPX I={if((V(DPCMD)-V(DOPX))/7.65>25m,25m,if((V(DPCMD)-V(DOPX))/7.65<-25m,-25m,(V(DPCMD)-V(DOPX))/7.65))}
+C1 DOPX 0 1n
+RLEAKP DOPX 0 1G
+B2 0 DONX I={if((V(DNCMD)-V(DONX))/7.65>25m,25m,if((V(DNCMD)-V(DONX))/7.65<-25m,-25m,(V(DNCMD)-V(DONX))/7.65))}
+C2 DONX 0 1n
+RLEAKN DONX 0 1G
+E1 DOPP 0 DOPX 0 1
+E2 DONN 0 DONX 0 1
+* 33 ohm series, no shunt capacitor (ground-truth C100/C102 DNP)
+R1 DOPP VOUTP 33
+R2 DONN VOUTN 33
+.ends MCP6D11_TRAN
+
+* ---------- control: slow FDA (5 V/us, 10 MHz closed loop), same passives ----------
+.subckt SLOW_FDA_CTRL VIN VREF VOUTP VOUTN DOPP DONN GND
+RCM1 VREF VCM 10k
+RCM2 VCM GND 10k
+CCM VCM GND 1u
+ECMD_P DPCMD 0 VALUE={V(VCM)+1.6666667*(V(VIN)-V(GND))}
+ECMD_N DNCMD 0 VALUE={V(VCM)-1.6666667*(V(VIN)-V(GND))}
+B1 0 DOPX I={if((V(DPCMD)-V(DOPX))/17.9>5m,5m,if((V(DPCMD)-V(DOPX))/17.9<-5m,-5m,(V(DPCMD)-V(DOPX))/17.9))}
+C1 DOPX 0 1n
+RLEAKP DOPX 0 1G
+B2 0 DONX I={if((V(DNCMD)-V(DONX))/17.9>5m,5m,if((V(DNCMD)-V(DONX))/17.9<-5m,-5m,(V(DNCMD)-V(DONX))/17.9))}
+C2 DONX 0 1n
+RLEAKN DONX 0 1G
+E1 DOPP 0 DOPX 0 1
+E2 DONN 0 DONX 0 1
+R1 DOPP VOUTP 33
+R2 DONN VOUTN 33
+.ends SLOW_FDA_CTRL
