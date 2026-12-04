@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "head": {
+    "generator": "circuit-json-to-kicad",
+    "generator_version": "0.0.1",
+    "project_name": "isl58315-driver.circuit",
+    "created": "2026-12-04T09:34:40.993Z",
+    "modified": "2026-12-04T09:34:40.993Z"
+  },
+  "meta": {
+    "version": 1
+  },
+  "text_variables": {},
+  "libraries": {
+    "pinned_symbol_libs": [],
+    "pinned_footprint_libs": []
+  },
+  "boards": [],
+  "cvpcb": {
+    "meta": {
+      "version": 0
+    }
+  },
+  "erc": {
+    "meta": {
+      "version": 0
+    },
+    "erc_exclusions": []
+  },
+  "net_settings": {
+    "meta": {
+      "version": 3
+    },
+    "last_net_id": 0,
+    "classes": [
+      {
+        "name": "Default",
+        "track_width": 0.15,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "clearance": 0.1
+      }
+    ],
+    "netclass_patterns": []
+  },
+  "pcbnew": {
+    "page_layout_descr_file": "",
+    "last_paths": {}
+  },
+  "schematic": {
+    "meta": {
+      "version": 1
+    },
+    "page_layout_descr_file": "",
+    "last_opened_files": [
+      "isl58315-driver.circuit.kicad_sch"
+    ]
+  },
+  "board": {
+    "meta": {
+      "version": 1
+    },
+    "design_settings": {
+      "rules": {
+        "min_via_annular_width": 0.05000000000000002,
+        "min_hole_clearance": 0.1,
+        "min_via_diameter": 0.4,
+        "min_track_width": 0.15,
+        "min_through_hole_diameter": 0.3,
+        "min_copper_edge_clearance": 0.2
+      }
+    },
+    "last_opened_board": "isl58315-driver.circuit.kicad_pcb"
+  },
+  "sheets": [
+    [
+      "b95bd334-7cff-426d-adcc-6f69e203ad60",
+      "Root"
+    ],
+    [
+      "1945361d-db8d-43ab-be73-a04c154b9698",
+      "ISL58315 Triple Laser Driver"
+    ]
+  ]
+}

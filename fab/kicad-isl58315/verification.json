@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-04T09:30:00.000Z",
+  "source": "isl58315-driver.circuit.tsx",
+  "kicad_project": "fab/kicad-isl58315/project/isl58315-driver.circuit.kicad_pro",
+  "topology": {
+    "driver": "ISL58315CRTZ (TQFN-40 5x5mm P0.4mm, EP=pin41), triple high-speed laser diode driver",
+    "pixel_interface": "15-bit parallel bus D0..D14 + DCLK (DDR), split into two headers by package side for fanout",
+    "serial_config": "SEN/SCLK/SDIO 3-wire register interface",
+    "anode_rails": "3x SPX3819M5 adjustable LDO from VCC_IN: B/G 6.2V (120k/30k), R 4.0V (68k/30k)",
+    "current_sinks": "IOUT1->LD_B-, IOUT2->LD_G-, IOUT3->LD_R-",
+    "strapping": "CE/RTZ/LOWP pulled high 4.7k, REST/MON/HTR/HTR_REF pulled low 10k, NC unconnected",
+    "headers": "J1 1x12 left-side pixel D0-D9 + rails; J3 1x8 bottom D10-D14/PIXCLK/CFG_SEN/CFG_SCLK; J4 1x3 PWRIN/D1V8/COM; J5 1x2 CFG_SDIO/COM; J2 1x6 laser anode/cathode pairs"
+  },
+  "electrical": {
+    "channels": 3,
+    "peak_current_per_channel_a": 1.0,
+    "output_rise_fall_ns": [1, 2],
+    "pixel_bus_width_bits": 15,
+    "max_pixel_data_rate_mhz_10bit": 300,
+    "anode_voltages_v": { "R": 4.0, "G": 6.2, "B": 6.2 },
+    "ldo_adj_reference_v": 1.235,
+    "via_drill_mm": 0.3,
+    "via_outer_diameter_mm": 0.4,
+    "header_hole_mm": 1.0
+  },
+  "kicad_validation": {
+    "erc_errors": 0,
+    "drc_errors": 0,
+    "unconnected_items": 0,
+    "schematic_parity_issues": 0
+  },
+  "notes": [
+    "Topology follows AR10 V1 sheet 9 with the ISL58315 laser driver and three SPX3819 anode LDOs.",
+    "Nets are neutral-named (PWR3V3/PWRIN/D1V8/COM/...) to avoid tscircuit auto power-symbol ERC errors on names beginning with V.",
+    "The 15-bit pixel bus is split into J1 (left-edge signals) and J3 (bottom-edge signals) because a 0.4mm-pitch QFN cannot fan out 15 signals across package edges to a single header within the autorouter's capacity; this is a harness-level concession, not a schematic change.",
+    "KiCad project clearance was set to 0.1mm (4 mil, JLCPCB capability) because 0.4mm-pitch QFN adjacent pads have only 0.10mm inherent gap.",
+    "The QFN thermal pad (pin41) was reduced from the tscircuit default 3.8mm to 2.7mm inside the exported kicad_pcb to clear the 0.1mm pad-to-pad gap; the tscircuit source retains the default footprint because the sized thermalpad string is rejected by the current footprinter.",
+    "Only J1 declares providesGround on COM to avoid a power-output-to-power-output ERC conflict; J4/J5 GND pins are plain net labels.",
+    "ERC/DRC checked with --severity-error: both 0 violations.",
+    "Gerber package: fab/kicad-isl58315/isl58315-driver-gerber.zip (11 files, T1C0.300 signal vias / T2C1.000 header holes)."
+  ]
+}

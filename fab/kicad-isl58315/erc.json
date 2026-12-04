@@ -1,0 +1,40 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-04T17:35:08",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/46de30ed-5e95-4684-aafe-3c4da2867ce9",
+            "violations": []
+        },
+        {
+            "path": "/ISL58315 Triple Laser Driver/",
+            "uuid_path": "/46de30ed-5e95-4684-aafe-3c4da2867ce9/e734011d-4a4e-48b6-85c6-03d230345b8f",
+            "violations": []
+        }
+    ],
+    "source": "isl58315-driver.circuit.kicad_sch"
+}
